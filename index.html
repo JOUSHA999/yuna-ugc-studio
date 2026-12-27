@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YUNA Studio — Photorealistic AI UGC &amp; Virtual Try-On Ad Production (48h Delivery)</title>
+<meta name="description" content="High-converting 9:16 AI UGC videos &amp; virtual try-on ads for beauty, activewear, wellness &amp; TikTok Shop brands. Zero product shipping. 48-hour delivery. Bilingual EN + JP.">
+<style>
+  :root {
+    --bg: #0c0b0a;
+    --surface: #151311;
+    --surface2: #1d1a17;
+    --ink: #f6f2eb;
+    --muted: #a99f94;
+    --accent: #d4a38a;
+    --sage: #8da38b;
+    --line: rgba(246,242,235,0.11);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+  nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 0; border-bottom: 1px solid var(--line);
+  }
+  .logo { font-family: Georgia, "Hiragino Mincho ProN", serif; font-size: 20px; letter-spacing: 0.14em; }
+  .logo span { color: var(--accent); }
+  .nav-cta {
+    text-decoration: none; background: var(--ink); color: var(--bg);
+    padding: 10px 18px; border-radius: 999px; font-size: 13px; font-weight: 700;
+  }
+  .hero {
+    display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 42px;
+    align-items: center; padding: 64px 0 56px;
+  }
+  @media (max-width: 860px) { .hero { grid-template-columns: 1fr; padding: 38px 0; } }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--accent); font-weight: 700; margin-bottom: 16px;
+  }
+  .eyebrow i { width: 8px; height: 8px; border-radius: 50%; background: var(--sage); display: inline-block; }
+  h1 {
+    font-family: Georgia, "Hiragino Mincho ProN", serif;
+    font-size: clamp(34px, 4.6vw, 56px); line-height: 1.1; font-weight: 500;
+    margin-bottom: 18px; letter-spacing: -0.02em;
+  }
+  h1 em { color: var(--accent); font-style: italic; }
+  .lead { font-size: 16.5px; color: var(--muted); max-width: 540px; margin-bottom: 28px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+  .btn-main {
+    text-decoration: none; background: var(--accent); color: #120f0d;
+    padding: 15px 26px; border-radius: 12px; font-weight: 700; font-size: 15px;
+  }
+  .btn-ghost {
+    text-decoration: none; border: 1px solid var(--line); color: var(--ink);
+    padding: 15px 24px; border-radius: 12px; font-weight: 600; font-size: 15px;
+    background: var(--surface);
+  }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; border-top: 1px solid var(--line); padding-top: 22px; }
+  .stat b { font-size: 24px; display: block; color: var(--ink); }
+  .stat span { font-size: 12px; color: var(--muted); }
+  .phone-frame {
+    max-width: 320px; margin: 0 auto; background: #000;
+    border: 2px solid rgba(255,255,255,0.16); border-radius: 34px;
+    overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,0.65);
+  }
+  .phone-frame video { width: 100%; display: block; aspect-ratio: 9 / 16; object-fit: cover; }
+  .phone-cap {
+    padding: 12px 16px; background: var(--surface); font-size: 12px; color: var(--muted);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  section.block { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 {
+    font-family: Georgia, "Hiragino Mincho ProN", serif;
+    font-size: clamp(26px, 3vw, 38px); font-weight: 500; margin-bottom: 10px;
+  }
+  .sub { color: var(--muted); font-size: 15px; margin-bottom: 30px; max-width: 640px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  @media (max-width: 860px) { .grid-3 { grid-template-columns: 1fr; } }
+  .demo-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
+  }
+  .demo-card video, .demo-card img {
+    width: 100%; aspect-ratio: 9 / 14; object-fit: cover; display: block; background: #000;
+  }
+  .demo-body { padding: 16px 18px; }
+  .tag {
+    display: inline-block; font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--sage); font-weight: 700; margin-bottom: 6px;
+  }
+  .demo-body h3 { font-size: 16px; margin-bottom: 6px; }
+  .demo-body p { font-size: 13px; color: var(--muted); }
+  .price-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+    padding: 28px 24px; display: flex; flex-direction: column;
+  }
+  .price-card.featured {
+    background: linear-gradient(180deg, #1f1a16 0%, #141210 100%);
+    border-color: var(--accent); position: relative;
+  }
+  .pop {
+    position: absolute; top: -12px; right: 20px; background: var(--accent); color: #120f0d;
+    font-size: 11px; font-weight: 800; padding: 4px 12px; border-radius: 999px; letter-spacing: 0.08em;
+  }
+  .tier { font-size: 12px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); font-weight: 700; }
+  .amount { font-size: 42px; font-weight: 700; margin: 10px 0 4px; }
+  .amount span { font-size: 14px; color: var(--muted); font-weight: 400; }
+  .pdesc { font-size: 13.5px; color: var(--muted); margin-bottom: 18px; }
+  .plist { list-style: none; margin-bottom: 24px; flex: 1; }
+  .plist li { font-size: 13.5px; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+  .plist li::before { content: "✓ "; color: var(--sage); font-weight: 700; }
+  .pbtn {
+    display: block; text-align: center; text-decoration: none; padding: 13px 16px;
+    border-radius: 12px; font-weight: 700; font-size: 14px;
+    background: var(--surface2); color: var(--ink); border: 1px solid var(--line);
+  }
+  .price-card.featured .pbtn { background: var(--accent); color: #120f0d; border: none; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
+  .step-box { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .step-num { font-family: Georgia, serif; font-size: 28px; color: var(--accent); margin-bottom: 8px; }
+  .step-box h3 { font-size: 16px; margin-bottom: 6px; }
+  .step-box p { font-size: 13.5px; color: var(--muted); }
+  .cta-box {
+    background: linear-gradient(135deg, #211b17 0%, #151815 100%);
+    border: 1px solid var(--accent); border-radius: 24px; padding: 40px 28px; text-align: center;
+  }
+  .cta-box h2 { margin-bottom: 10px; }
+  .cta-box p { color: var(--muted); max-width: 560px; margin: 0 auto 24px; }
+  footer { padding: 34px 0 48px; text-align: center; color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--line); margin-top: 56px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <div class="logo">YUNA<span>.STUDIO</span></div>
+    <a class="nav-cta" href="#contact">Get Free 5s Sample →</a>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow"><i></i> AI UGC &amp; VIRTUAL TRY-ON AD PRODUCTION · JP &amp; EN</div>
+      <h1>Turn 1 Product Photo into <em>High-Converting</em> TikTok &amp; Reels Ads in 48 Hours.</h1>
+      <p class="lead">
+        No product shipping. No creator delays. No studio rent. We dress photorealistic AI creators in your exact activewear, beauty, or wellness products — complete with real-motion video, native human voiceover (English or Japanese), and ad-ready captions.
+      </p>
+      <div class="cta-row">
+        <a class="btn-main" href="#contact">Request a Free 5-Sec Custom Sample</a>
+        <a class="btn-ghost" href="#pricing">View Ad Packs ($299)</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>48 hrs</b><span>Turnaround per batch</span></div>
+        <div class="stat"><b>$0</b><span>Shipping or studio cost</span></div>
+        <div class="stat"><b>EN + JP</b><span>Native studio voices</span></div>
+      </div>
+    </div>
+
+    <div class="phone-frame">
+      <video controls playsinline muted autoplay loop poster="assets/06-flux-dusty-rose-outfit.jpg">
+        <source src="assets/flux31-yuna-dusty-rose-5s.mp4" type="video/mp4">
+      </video>
+      <div class="phone-cap">
+        <span>Real-Motion Virtual Try-On (9:16)</span>
+        <span style="color:var(--sage);font-weight:700;">● FLUX 3.1 + VTON</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="demos">
+    <h2>Live Production Samples</h2>
+    <p class="sub">Every clip below was produced with zero physical samples, zero studio shoots, and 100% consistent creator identity across outfits, kitchens, and lighting.</p>
+    <div class="grid-3">
+      <div class="demo-card">
+        <video controls playsinline poster="assets/06-flux-dusty-rose-outfit.jpg">
+          <source src="assets/reel-04-flux-dusty-rose-fitcheck.mp4" type="video/mp4">
+        </video>
+        <div class="demo-body">
+          <div class="tag">Activewear Virtual Try-On</div>
+          <h3>Dusty-Rose Ribbed Fit-Check Ad (22s)</h3>
+          <p>Real-motion 9:16 try-on hook + bilingual captions + copyright-free chill audio for TikTok Shop &amp; Meta Ads.</p>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <video controls playsinline poster="assets/07-flux-morning-smoothie.jpg">
+          <source src="assets/yuna-true-voice-demo.mp4" type="video/mp4">
+        </video>
+        <div class="demo-body">
+          <div class="tag">Expressive Studio Voice + R&amp;B Ducking</div>
+          <h3>Morning Ritual &amp; Manifestation Hook (26s)</h3>
+          <p>Authentic breathy close-mic Japanese voiceover mixed at -14 LUFS with sidechain-ducked chill R&amp;B beat.</p>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <img src="assets/07-flux-morning-smoothie.jpg" alt="Kitchen Gadget &amp; Supplement Placement">
+        <div class="demo-body">
+          <div class="tag">Kitchen Gadget &amp; Supplement UGC</div>
+          <h3>Cordless Blender &amp; Glow Smoothie Placement</h3>
+          <p>Product-accurate placement for supplements, collagen powders, blenders, tumblers, and beauty devices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>How It Works (3 Simple Steps)</h2>
+    <p class="sub">Built for Shopify, TikTok Shop, Amazon, and Rakuten brands that need winning creative tests every week.</p>
+    <div class="steps">
+      <div class="step-box">
+        <div class="step-num">01</div>
+        <h3>Send Your Product Link or Photo</h3>
+        <p>Drop a clean front/back image of your activewear, skincare bottle, beauty device, or kitchen gadget. No physical shipping needed.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">02</div>
+        <h3>Virtual Try-On + Viral Hook Scripting</h3>
+        <p>We map your exact fabric/packaging onto our consistent creator, write 3–5 direct-response TikTok/Reels hooks, and animate real-motion clips.</p>
+      </div>
+      <div class="step-box">
+        <div class="step-num">03</div>
+        <h3>Launch-Ready 9:16 Videos in 48h</h3>
+        <p>Receive 1080p MP4s with native Japanese or English voiceover, safe-zone captions, licensed background music, and clean non-captioned ad variants.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="pricing">
+    <h2>Transparent Creative Packs</h2>
+    <p class="sub">Test 5 winning ad hooks for less than the cost of 1 traditional UGC creator shoot.</p>
+    <div class="grid-3">
+      <div class="price-card">
+        <div class="tier">Starter Test Pack</div>
+        <div class="amount">$299 <span>/ one-time</span></div>
+        <p class="pdesc">Perfect for testing 1 hero SKU across 5 different viral hooks on TikTok Ads or Meta Reels.</p>
+        <ul class="plist">
+          <li>5 × 9:16 1080p AI UGC / Try-On Videos (15–25s)</li>
+          <li>5 distinct scroll-stopping opening hooks</li>
+          <li>Native English OR Japanese studio voiceover</li>
+          <li>4 high-res VTON product stills included</li>
+          <li>48-hour delivery + 1 revision round</li>
+        </ul>
+        <a class="pbtn" href="mailto:yuna.wellness.2026@gmail.com?subject=Starter%20AI%20UGC%20Pack%20(%24299)">Book Starter Pack →</a>
+      </div>
+
+      <div class="price-card featured">
+        <div class="pop">MOST POPULAR</div>
+        <div class="tier">Growth Ad Pack</div>
+        <div class="amount">$599 <span>/ one-time</span></div>
+        <p class="pdesc">Built for activewear, beauty &amp; TikTok Shop brands scaling multi-SKU creative testing.</p>
+        <ul class="plist">
+          <li>12 × 9:16 1080p AI UGC Videos (3 SKUs × 4 hooks)</li>
+          <li>Both English &amp; Japanese versions available</li>
+          <li>Sidechain-mastered -14 LUFS audio + captions</li>
+          <li>12 photorealistic VTON product photos for PDP/ads</li>
+          <li>Full commercial ad usage rights forever</li>
+        </ul>
+        <a class="pbtn" href="mailto:yuna.wellness.2026@gmail.com?subject=Growth%20AI%20UGC%20Pack%20(%24599)">Book Growth Pack →</a>
+      </div>
+
+      <div class="price-card">
+        <div class="tier">Monthly Creative Partner</div>
+        <div class="amount">$990 <span>/ month</span></div>
+        <p class="pdesc">Your dedicated AI brand ambassador pumping out fresh daily creatives to kill ad fatigue.</p>
+        <ul class="plist">
+          <li>20 × 9:16 AI UGC / Try-On Videos every month</li>
+          <li>Custom exclusive AI ambassador for your brand</li>
+          <li>Weekly hook &amp; winner iteration based on ad CTR</li>
+          <li>Priority 24-hour turnaround on new drops</li>
+          <li>Cancel anytime — no long-term lock-in</li>
+        </ul>
+        <a class="pbtn" href="mailto:yuna.wellness.2026@gmail.com?subject=Monthly%20AI%20UGC%20Retainer%20(%24990)">Apply for Monthly Slot →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="cta-box">
+      <h2>Want to See Your Product First?</h2>
+      <p>Send us 1 product photo or store URL — we will generate a custom 5-second virtual try-on preview for your brand within 24 hours, free of charge.</p>
+      <div class="cta-row" style="justify-content:center;margin-bottom:0;">
+        <a class="btn-main" href="mailto:yuna.wellness.2026@gmail.com?subject=Free%205s%20AI%20UGC%20Sample%20Request&body=Hi%20YUNA%20Studio%2C%0A%0AHere%20is%20my%20product%20URL%3A%20%0ATarget%20language%20(EN%20or%20JP)%3A%20">Email for Free 5s Sample →</a>
+        <a class="btn-ghost" href="https://www.instagram.com/yuna.moves.2026/" target="_blank">DM @yuna.moves.2026</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 YUNA Studio · Photorealistic AI UGC &amp; Virtual Try-On Ad Production<br>
+    Live Creator Channels: <a href="https://www.instagram.com/yuna.moves.2026/" style="color:var(--accent)">Instagram</a> · <a href="https://www.tiktok.com/@yuna.wellness" style="color:var(--accent)">TikTok</a> · <a href="https://jousha999.github.io/yuna-wellness/" style="color:var(--accent)">YUNA Storefront</a>
+  </footer>
+</div>
+</body>
+</html>
